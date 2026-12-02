@@ -1,0 +1,613 @@
+{
+  "name": "Italy",
+  "slug": "italy",
+  "iso2": "IT",
+  "accent": "#009246",
+  "capital": "Rome",
+  "officialName": "Italian Republic",
+  "tagline": "Quirinale government desks for the SSN, INPS, and the Agenzia delle Entrate",
+  "population": "≈59 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "Italian"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Servizio Sanitario Nazionale steps written for the Ministry of Health and the regional ASL",
+    "Agenzia delle Entrate and INPS kept as separate desks",
+    "Region, province, and comune routing for Milan, Rome, Naples, and Palermo"
+  ],
+  "priorityServices": [
+    "health",
+    "education-and-merit",
+    "economy-finance",
+    "interior",
+    "labour-social-policies",
+    "infrastructure-transport"
+  ],
+  "nationalFocus": "Sending tessera sanitaria, SPID-backed tax, and anagrafe questions to the Italian ministry or agency that holds the file.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Province",
+      "Comune"
+    ],
+    "regions": [
+      {
+        "name": "Lombardy",
+        "districts": [
+          {
+            "name": "Milan",
+            "areas": [
+              "Duomo",
+              "Navigli",
+              "Bicocca"
+            ]
+          },
+          {
+            "name": "Brescia",
+            "areas": [
+              "Centro Storico",
+              "Carmine",
+              "Mompiano"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lazio",
+        "districts": [
+          {
+            "name": "Rome",
+            "areas": [
+              "Prati",
+              "Testaccio",
+              "Ostiense"
+            ]
+          },
+          {
+            "name": "Latina",
+            "areas": [
+              "Centro",
+              "Q4",
+              "Borgo Sabotino"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Campania",
+        "districts": [
+          {
+            "name": "Naples",
+            "areas": [
+              "Spaccanapoli",
+              "Vomero",
+              "Fuorigrotta"
+            ]
+          },
+          {
+            "name": "Salerno",
+            "areas": [
+              "Centro",
+              "Pastena",
+              "Mercatello"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sicily",
+        "districts": [
+          {
+            "name": "Palermo",
+            "areas": [
+              "Ballarò",
+              "Kalsa",
+              "Mondello"
+            ]
+          },
+          {
+            "name": "Catania",
+            "areas": [
+              "Centro",
+              "San Berillo",
+              "Ognina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Veneto",
+        "districts": [
+          {
+            "name": "Venice",
+            "areas": [
+              "San Marco",
+              "Dorsoduro",
+              "Mestre"
+            ]
+          },
+          {
+            "name": "Verona",
+            "areas": [
+              "Centro",
+              "Borgo Trento",
+              "Veronetta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tuscany",
+        "districts": [
+          {
+            "name": "Florence",
+            "areas": [
+              "Oltrarno",
+              "Santa Croce",
+              "Rifredi"
+            ]
+          },
+          {
+            "name": "Pisa",
+            "areas": [
+              "Centro",
+              "Porta a Mare",
+              "Cisanello"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The President appoints the President of the Council of Ministers, who forms the Council of Ministers responsible to Parliament.",
+  "executive": "Giorgia Meloni is President of the Council of Ministers, leading the current Meloni government. President Sergio Mattarella is head of state. The health minister in the cabinet record is Orazio Schillaci and the economy minister is Giancarlo Giorgetti. Verified 2 December 2026.",
+  "repoDescription": "Italy citizen desk for the Meloni government, the Servizio Sanitario Nazionale, INPS, and the Agenzia delle Entrate rather than a generic department list.",
+  "sources": [
+    "https://www.governo.it/",
+    "https://en.wikipedia.org/wiki/Meloni_government"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health frames the Servizio Sanitario Nazionale. Regions and local health authorities deliver care, and the tessera sanitaria identifies the patient.",
+      "services": [
+        {
+          "name": "Tessera sanitaria request",
+          "description": "Residents ask the local health authority for a tessera sanitaria or a replacement Residents of Italy file this with Ministry of Health."
+        },
+        {
+          "name": "Medico di base choice",
+          "description": "A resident chooses or changes the general practitioner in the regional health system Residents of Italy file this with Ministry of Health."
+        },
+        {
+          "name": "Ticket exemption file",
+          "description": "Patients file for a ticket exemption when income or condition qualifies Residents of Italy file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts Tessera sanitaria request when the applicant lives outside the main city",
+        "A Medico di base choice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Ticket exemption file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tessera sanitaria request packet, matching the civil identity record.",
+        "Scan Medico di base choice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tessera sanitaria request",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents ask the local health authority for a tessera sanitaria or a replacement Residents of Italy file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tessera sanitaria request form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tessera sanitaria request at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-and-merit",
+      "name": "Ministry of Education and Merit",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education and Merit runs state schools, the curriculum, and the state examination at the end of secondary school.",
+      "services": [
+        {
+          "name": "Iscrizione scolastica",
+          "description": "Families enroll a pupil in a state school for the coming year Residents of Italy file this with Ministry of Education and Merit."
+        },
+        {
+          "name": "State examination certificate",
+          "description": "A graduate requests the diploma certificate after the esame di Stato Residents of Italy file this with Ministry of Education and Merit."
+        },
+        {
+          "name": "School transfer between institutes",
+          "description": "A family asks the school office to move a pupil's file to another institute Residents of Italy file this with Ministry of Education and Merit."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts Iscrizione scolastica when the applicant lives outside the main city",
+        "A State examination certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer between institutes after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Iscrizione scolastica packet, matching the civil identity record.",
+        "Scan State examination certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Iscrizione scolastica",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Families enroll a pupil in a state school for the coming year Residents of Italy file this with Ministry of Education and Merit."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Iscrizione scolastica form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Iscrizione scolastica at Ministry of Education and Merit and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "economy-finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Economy and Finance supervises the Agenzia delle Entrate, which collects IRPEF, VAT, and property taxes.",
+      "services": [
+        {
+          "name": "Modello 730 precompiled return",
+          "description": "Employees review the precompiled 730 income return in the Agenzia delle Entrate channel Residents of Italy file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Codice fiscale certificate",
+          "description": "A person requests a codice fiscale certificate or a duplicate card Residents of Italy file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "IMU property payment",
+          "description": "Owners pay the municipal property tax using the revenue-agency rules Residents of Italy file this with Ministry of Economy and Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts Modello 730 precompiled return when the applicant lives outside the main city",
+        "A Codice fiscale certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on IMU property payment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Modello 730 precompiled return packet, matching the civil identity record.",
+        "Scan Codice fiscale certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Modello 730 precompiled return",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Employees review the precompiled 730 income return in the Agenzia delle Entrate channel Residents of Italy file this with Ministry of Economy and Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Modello 730 precompiled return form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Modello 730 precompiled return at Ministry of Economy and Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Ministry of the Interior runs the anagrafe, the questura, and the issuance of the carta d'identità and the passaporto.",
+      "services": [
+        {
+          "name": "Carta d'identità elettronica",
+          "description": "Residents book the electronic identity card at the comune anagrafe Residents of Italy file this with Ministry of the Interior."
+        },
+        {
+          "name": "Passaporto at the questura",
+          "description": "Applicants file a passport request at the questura with the required marca da bollo Residents of Italy file this with Ministry of the Interior."
+        },
+        {
+          "name": "Residence registration",
+          "description": "A person registers residence at the anagrafe of the comune Residents of Italy file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts Carta d'identità elettronica when the applicant lives outside the main city",
+        "A Passaporto at the questura file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Carta d'identità elettronica packet, matching the civil identity record.",
+        "Scan Passaporto at the questura supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Carta d'identità elettronica",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents book the electronic identity card at the comune anagrafe Residents of Italy file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Carta d'identità elettronica form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Carta d'identità elettronica at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-policies",
+      "name": "Ministry of Labour and Social Policies",
+      "icon": "HandHeart",
+      "description": "Labour and Social Policies sets the rules for INPS pensions, NASpI unemployment support, and workplace inspections.",
+      "services": [
+        {
+          "name": "NASpI unemployment claim",
+          "description": "A dismissed worker claims NASpI through the INPS channel Residents of Italy file this with Ministry of Labour and Social Policies."
+        },
+        {
+          "name": "Old-age pension file",
+          "description": "An insured person opens an old-age pension file with INPS Residents of Italy file this with Ministry of Labour and Social Policies."
+        },
+        {
+          "name": "CU income certificate",
+          "description": "A worker downloads the certificazione unica used for the tax return Residents of Italy file this with Ministry of Labour and Social Policies."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts NASpI unemployment claim when the applicant lives outside the main city",
+        "A Old-age pension file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on CU income certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NASpI unemployment claim packet, matching the civil identity record.",
+        "Scan Old-age pension file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NASpI unemployment claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A dismissed worker claims NASpI through the INPS channel Residents of Italy file this with Ministry of Labour and Social Policies."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NASpI unemployment claim form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NASpI unemployment claim at Ministry of Labour and Social Policies and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure-transport",
+      "name": "Ministry of Infrastructure and Transport",
+      "icon": "Car",
+      "description": "Infrastructure and Transport supervises the motorizzazione civile, which issues the patente and vehicle registration papers.",
+      "services": [
+        {
+          "name": "Patente renewal",
+          "description": "Drivers renew a driving licence at the motorizzazione or an authorized agency Residents of Italy file this with Ministry of Infrastructure and Transport."
+        },
+        {
+          "name": "Vehicle registration paper",
+          "description": "Owners update the libretto di circolazione after a sale or a technical change Residents of Italy file this with Ministry of Infrastructure and Transport."
+        },
+        {
+          "name": "Revision booking",
+          "description": "Owners book the periodic vehicle inspection Residents of Italy file this with Ministry of Infrastructure and Transport."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts Patente renewal when the applicant lives outside the main city",
+        "A Vehicle registration paper file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Revision booking after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Patente renewal packet, matching the civil identity record.",
+        "Scan Vehicle registration paper supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Patente renewal",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a driving licence at the motorizzazione or an authorized agency Residents of Italy file this with Ministry of Infrastructure and Transport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Patente renewal form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Patente renewal at Ministry of Infrastructure and Transport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-food-sovereignty",
+      "name": "Ministry of Agriculture, Food Sovereignty and Forests",
+      "icon": "Wheat",
+      "description": "This ministry runs agricultural payments, food-origin rules, and forestry policy for farms and producers.",
+      "services": [
+        {
+          "name": "AGEA farm payment",
+          "description": "Farmers follow an AGEA payment file for a CAP-related scheme Residents of Italy file this with Ministry of Agriculture, Food Sovereignty and Forests."
+        },
+        {
+          "name": "Fascicolo aziendale update",
+          "description": "A farm updates the company file before a payment claim Residents of Italy file this with Ministry of Agriculture, Food Sovereignty and Forests."
+        },
+        {
+          "name": "Phytosanitary movement paper",
+          "description": "A grower asks which plant-health paper is needed to move nursery stock Residents of Italy file this with Ministry of Agriculture, Food Sovereignty and Forests."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts AGEA farm payment when the applicant lives outside the main city",
+        "A Fascicolo aziendale update file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Phytosanitary movement paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the AGEA farm payment packet, matching the civil identity record.",
+        "Scan Fascicolo aziendale update supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "AGEA farm payment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Farmers follow an AGEA payment file for a CAP-related scheme Residents of Italy file this with Ministry of Agriculture, Food Sovereignty and Forests."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the AGEA farm payment form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge AGEA farm payment at Ministry of Agriculture, Food Sovereignty and Forests and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "business-made-in-italy",
+      "name": "Ministry of Business and Made in Italy",
+      "icon": "Briefcase",
+      "description": "Business and Made in Italy sets company and trade rules that the chambers of commerce apply in the registro imprese.",
+      "services": [
+        {
+          "name": "Registro imprese filing",
+          "description": "A company files a change with the chamber of commerce registro imprese Residents of Italy file this with Ministry of Business and Made in Italy."
+        },
+        {
+          "name": "Partita IVA opening",
+          "description": "A sole trader opens a VAT number under the revenue and business rules Residents of Italy file this with Ministry of Business and Made in Italy."
+        },
+        {
+          "name": "Made in Italy grant notice",
+          "description": "A firm checks a published incentive notice before applying Residents of Italy file this with Ministry of Business and Made in Italy."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts Registro imprese filing when the applicant lives outside the main city",
+        "A Partita IVA opening file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Made in Italy grant notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Registro imprese filing packet, matching the civil identity record.",
+        "Scan Partita IVA opening supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Registro imprese filing",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A company files a change with the chamber of commerce registro imprese Residents of Italy file this with Ministry of Business and Made in Italy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Registro imprese filing form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Registro imprese filing at Ministry of Business and Made in Italy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "university-research",
+      "name": "Ministry of University and Research",
+      "icon": "University",
+      "description": "University and Research funds public universities and the rules for degrees and research doctorates.",
+      "services": [
+        {
+          "name": "University enrollment",
+          "description": "Admitted students enroll at the public university named in the admission notice Residents of Italy file this with Ministry of University and Research."
+        },
+        {
+          "name": "Degree parchment",
+          "description": "Graduates request the official degree certificate Residents of Italy file this with Ministry of University and Research."
+        },
+        {
+          "name": "Doctorate call",
+          "description": "Candidates read a public doctorate call published by a university under the ministry rules Residents of Italy file this with Ministry of University and Research."
+        }
+      ],
+      "commonIssues": [
+        "In Italy, which counter accepts University enrollment when the applicant lives outside the main city",
+        "A Degree parchment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Doctorate call after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the University enrollment packet, matching the civil identity record.",
+        "Scan Degree parchment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "University enrollment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Admitted students enroll at the public university named in the admission notice Residents of Italy file this with Ministry of University and Research."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the University enrollment form must match the identity document Italy already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge University enrollment at Ministry of University and Research and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
